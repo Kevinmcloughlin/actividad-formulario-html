@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Taller Desarrollo Web</title>
+</head>
+<body>
+
+    <h1>Formulario de Inscripción - Taller de Desarrollo Web</h1>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Datos Personales</legend>
+
+            <label for="nombre">Nombres y Apellidos:</label>
+            <input type="text" id="nombre" name="nombre"
+            required minlength="3" maxlength="80"
+            placeholder="Ingrese sus nombres completos">
+
+            <br><br>
+
+            <label for="correo">Correo Electrónico:</label>
+            <input type="email" id="correo" name="correo"
+            required placeholder="ejemplo@correo.com">
+
+            <br><br>
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono"
+            pattern="[0-9]{10}"
+            placeholder="0999999999">
+
+            <br><br>
+
+            <label for="edad">Edad:</label>
+            <input type="number" id="edad" name="edad"
+            min="15" max="80" required>
+
+            <br><br>
+
+            <label for="fecha">Fecha de nacimiento:</label>
+            <input type="date" id="fecha" name="fecha">
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Datos Académicos</legend>
+
+            <label for="carrera">Carrera o Curso:</label>
+            <input type="text" id="carrera" name="carrera" required>
+
+            <br><br>
+
+            <label for="nivel">Nivel Académico:</label>
+            <select id="nivel" name="nivel" required>
+                <option value="">Seleccione una opción</option>
+                <option value="bachillerato">Bachillerato</option>
+                <option value="tecnologico">Tecnológico</option>
+                <option value="universitario">Universitario</option>
+            </select>
+
+            <br><br>
+
+            <label for="institucion">Institución Educativa:</label>
+            <input type="text" id="institucion" name="institucion">
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Preferencias del Taller</legend>
+
+            <p>Modalidad:</p>
+
+            <input type="radio" id="presencial" name="modalidad" value="presencial" required>
+            <label for="presencial">Presencial</label>
+
+            <input type="radio" id="virtual" name="modalidad" value="virtual">
+            <label for="virtual">Virtual</label>
+
+            <input type="radio" id="hibrida" name="modalidad" value="hibrida">
+            <label for="hibrida">Híbrida</label>
+
+            <br><br>
+
+            <p>Temas de Interés:</p>
+
+            <input type="checkbox" id="html" name="temas" value="html">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="css" name="temas" value="css">
+            <label for="css">CSS</label>
+
+            <input type="checkbox" id="javascript" name="temas" value="javascript">
+            <label for="javascript">JavaScript</label>
+
+            <br><br>
+
+            <p>Nivel de conocimiento:</p>
+
+            <input type="radio" id="basico" name="nivel_conocimiento" value="basico">
+            <label for="basico">Básico</label>
+
+            <input type="radio" id="intermedio" name="nivel_conocimiento" value="intermedio">
+            <label for="intermedio">Intermedio</label>
+
+            <input type="radio" id="avanzado" name="nivel_conocimiento" value="avanzado">
+            <label for="avanzado">Avanzado</label>
+
+            <br><br>
+
+            <label for="color">Color Favorito:</label>
+            <input type="color" id="color" name="color">
+
+            <br><br>
+
+            <label for="motivacion">Nivel de Motivación:</label>
+            <input type="range" id="motivacion" name="motivacion"
+            min="1" max="10" step="1">
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Disponibilidad</legend>
+
+            <label for="fecha_inicio">Fecha Preferida:</label>
+            <input type="date" id="fecha_inicio" name="fecha_inicio">
+
+            <br><br>
+
+            <label for="hora">Hora Disponible:</label>
+            <input type="time" id="hora" name="hora">
+
+            <br><br>
+
+            <label for="jornada">Jornada Preferida:</label>
+            <select id="jornada" name="jornada">
+                <option value="manana">Mañana</option>
+                <option value="tarde">Tarde</option>
+                <option value="noche">Noche</option>
+            </select>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Información Adicional</legend>
+
+            <label for="archivo">Subir Archivo:</label>
+            <input type="file" id="archivo" name="archivo">
+
+            <br><br>
+
+            <label for="portafolio">Portafolio o Perfil:</label>
+            <input type="url" id="portafolio" name="portafolio"
+            placeholder="https://ejemplo.com">
+
+            <br><br>
+
+            <label for="comentarios">Comentarios Adicionales:</label>
+
+            <br>
+
+            <textarea id="comentarios" name="comentarios"
+            rows="5" cols="40"
+            placeholder="Escriba aquí sus comentarios"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Enviar Inscripción</button>
+        <button type="reset">Limpiar Formulario</button>
+
+    </form>
+
+</body>
+</html>
